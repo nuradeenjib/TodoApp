@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My lists · Tick</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><h1>Tick</h1><span id="who"></span><button id="logout">Log out</button></header>
+<p id="error" class="error" role="alert"></p>
+<div class="layout">
+  <nav class="card" aria-label="Your lists">
+    <form id="new-list" class="row">
+      <input id="list-name" aria-label="New list name" placeholder="New list name" maxlength="100">
+      <button class="primary">Create</button>
+    </form>
+    <ul id="lists"></ul>
+  </nav>
+  <main class="card">
+    <p id="empty">Create a list to get started.</p>
+    <section id="detail" hidden>
+      <div class="row"><h2 id="title"></h2><button id="rename">Rename</button><button id="remove" class="danger">Delete list</button></div>
+      <form id="new-item" class="row">
+        <input id="item-text" aria-label="New item" placeholder="Add an item" maxlength="500">
+        <button class="primary">Add</button>
+      </form>
+      <div class="row" role="group" aria-label="Filter">
+        <button data-filter="all">All</button><button data-filter="open">Open</button><button data-filter="done">Done</button>
+        <button id="clear">Clear completed</button>
+      </div>
+      <ul id="items"></ul>
+    </section>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tick-todo
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /login
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: NODE_VERSION, value: 22 }
+      - { key: DATABASE_URL, sync: false }
+      - { key: DATABASE_AUTH_TOKEN, sync: false }

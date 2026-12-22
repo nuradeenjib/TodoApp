@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in · Tick</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="card auth">
+  <h1>Tick</h1>
+  <p id="intro">Log in to see your lists.</p>
+  <form id="auth" novalidate>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email">
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password">
+    <p id="error" class="error" role="alert"></p>
+    <button id="submit" class="primary">Log in</button>
+  </form>
+  <button id="toggle" class="link">New here? Create an account</button>
+</main>
+<script src="/login.js"></script>
+</body>
+</html>
