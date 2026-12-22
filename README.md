@@ -1,10 +1,3 @@
-## Live Demo & Judges' Test Account
-- **Live URL:** https://tick-todo.onrender.com
-- **Email:** `judge@example.com`
-- **Password:** `judge@example.com`
-
-
-
 # Tick: a to-do list with user accounts
 
 ## What was built
