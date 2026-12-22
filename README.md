@@ -1,5 +1,5 @@
 ## Live Demo & Judges' Test Account
-- **Live URL:** https://onrender.com
+- **Live URL:** https://tick-todo.onrender.com
 - **Email:** `judge@example.com`
 - **Password:** `judge@example.com`
 
