@@ -23,7 +23,6 @@ Needs Node.js 20 or later. No database setup or environment variables.
 
        DATABASE_URL=... DATABASE_AUTH_TOKEN=... SEED_PASSWORD='choose-one' npm run seed
 
-   The login is `judge@example.com` (override with `SEED_EMAIL`).
 
 ## Environment variables
 | Name | Purpose |
