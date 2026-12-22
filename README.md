@@ -1,3 +1,10 @@
+## Live Demo & Judges' Test Account
+- **Live URL:** https://onrender.com
+- **Email:** `judge@example.com`
+- **Password:** `judge@example.com`
+
+
+
 # Tick: a to-do list with user accounts
 
 ## What was built
